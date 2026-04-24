@@ -1,0 +1,116 @@
+/* Clinic Dashboard Theme */
+.container {
+    display: flex;
+    height: 100vh;
+    background-color: #F4F7F9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: #1A2E35;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    fontSize: 1.5rem;
+    font-weight: bold;
+    color: #4FD1C5;
+    margin-bottom: 50px;
+}
+
+.patient-card {
+    background-color: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.sidebar-text {
+    font-size: 0.9rem;
+    color: #CBD5E0;
+    margin: 5px 0;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.header {
+    height: 70px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #48BB78;
+    margin-right: 10px;
+}
+
+.chat-window {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.user-row { align-self: flex-end; max-width: 70%; }
+.ai-row { align-self: flex-start; max-width: 75%; }
+
+.user-bubble {
+    background-color: #3182CE;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 18px 18px 0 18px;
+}
+
+.ai-bubble {
+    background-color: white;
+    color: #2D3748;
+    padding: 12px 18px;
+    border-radius: 18px 18px 18px 0;
+    border: 1px solid #E2E8F0;
+    line-height: 1.6;
+}
+
+.input-area {
+    padding: 20px 30px;
+    background-color: white;
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid #E2E8F0;
+}
+
+.input-field {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    background-color: #F8FAFC;
+    outline: none;
+}
+
+.send-btn {
+    background-color: #1A2E35;
+    color: white;
+    padding: 0 25px;
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
